@@ -6,7 +6,6 @@ ent-CMVendorMedical = { ent-CMVendorMedicalAllAccess }
 ent-RMCVendorMedicalPVE = { ent-CMVendorMedical }
     .suffix = PVE
 ent-CMVendorChemistry = Вей-Хим Плюс
-    .suffix = { ent-CMVendorMedical.suffix }
 ent-ColMarTechMarineMedical = МедШкаф КолМорТех
 ent-ColMarTechMarineMedicalPowered = { ent-ColMarTechMarineMedical }
     .suffix = Запитанный

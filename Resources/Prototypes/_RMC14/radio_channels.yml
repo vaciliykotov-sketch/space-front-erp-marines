@@ -177,7 +177,7 @@
 
 - type: radioChannel # Only used by Corporate Liason to hand out to bodyguards / command.
   id: WEYA
-  name: "чат-радио-WY"
+  name: "chat-radio-wy"
   keycode: "w" #w in CM13
   frequency: 1231
   color: "#fe9b24"
@@ -186,7 +186,7 @@
 
 - type: radioChannel
   id: CMB
-  name: "чат-радио-CMB"
+  name: "chat-radio-cmb"
   keycode: "l"
   frequency: 1220
   color: "#1b748c"

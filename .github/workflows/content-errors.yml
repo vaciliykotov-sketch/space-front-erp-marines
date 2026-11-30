@@ -1,0 +1,48 @@
+name: Content Errors (диагностика)
+
+# Ручной запуск. Показывает ВСЕ ошибки контента за один раз, а не только первую.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    name: Collect content errors
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - name: Setup .NET Core
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 9.0.x
+      - name: Install dependencies
+        run: dotnet restore Content.YAMLLinter/Content.YAMLLinter.csproj
+      - name: Build
+        run: dotnet build Content.YAMLLinter/Content.YAMLLinter.csproj --configuration Release --no-restore /p:WarningsAsErrors= /m
+      - name: Run linter without stopping on first error
+        env:
+          CONTENT_TEST_FAILURE_LEVEL: Fatal
+        run: |
+          set +e
+          dotnet run --project Content.YAMLLinter/Content.YAMLLinter.csproj --no-build 2>&1 | tee linter.log
+          echo "exit code: ${PIPESTATUS[0]}"
+          exit 0
+      - name: List errors
+        run: |
+          grep -E "\[ERRO\]|\[FATL\]|\[WARN\]|\[EROR\]" linter.log | sed 's/^[0-9,.]*s //' | sort | uniq -c | sort -rn > errors.txt || true
+          echo "## Ошибки контента" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          head -c 60000 errors.txt >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat errors.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: content-errors
+          path: |
+            linter.log
+            errors.txt
+          retention-days: 7

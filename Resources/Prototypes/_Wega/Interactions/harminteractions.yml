@@ -52,7 +52,6 @@
   delayStartTargetMessage: interaction-action-delay-cauterize-target
   delayStartOtherMessage: interaction-action-delay-cauterize-other
   delayStartColorMessage: Red
-  canInteractSelf: true
   cooldown: 2.5
   delay: 0.1
   conditions:

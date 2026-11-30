@@ -35,7 +35,6 @@
 
 - type: entity
   id: RMCSurvivorPresetHybrisaSynthExecBodyguard
-  setPreference: false
   name: "пресет синтета-выжившего телохранителя руководителя Хибриса"
   categories: [ HideSpawnMenu ] # Todo random research notes, telebaton in backpack
   components:

@@ -83,6 +83,5 @@
 - type: entity
   parent: RMCGearSurvivorPresetUNMC
   id: RMCSurvivorPresetNVResearchDirector
-  setPreference: false
   name: "предустановка директора исследований Варадеро" # TODO RMC14: research notes
   categories: [ HideSpawnMenu ]

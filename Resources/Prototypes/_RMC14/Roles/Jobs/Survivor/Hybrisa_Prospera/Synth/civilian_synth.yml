@@ -33,7 +33,6 @@
 
 - type: entity
   id: RMCSurvivorPresetHybrisaSynthCivilian
-  setPreference: false
   name: "пресет синтета-выжившего гражданского колониста Хибриса"
   categories: [ HideSpawnMenu ]
   components:

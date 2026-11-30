@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMSquad
-  name: "отдел-CMОтряд"
+  name: "cm-department-squad"
   description: cm-department-Marine-description
   color: "#DE3A3A"
   roles:

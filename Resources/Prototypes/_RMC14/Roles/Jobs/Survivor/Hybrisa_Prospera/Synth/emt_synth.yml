@@ -34,7 +34,6 @@
 
 - type: entity
   id: RMCSurvivorPresetHybrisaSynthEMT
-  setPreference: false
   name: "пресет синтета-выжившего EMT Хибриса"
   categories: [ HideSpawnMenu ]
   components:

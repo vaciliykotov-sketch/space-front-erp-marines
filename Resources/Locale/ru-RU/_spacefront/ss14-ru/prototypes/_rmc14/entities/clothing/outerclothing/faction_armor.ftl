@@ -26,6 +26,5 @@ ent-RMCArmorMercenaryHEFAFilled = { ent-RMCArmorMercenaryHEFA }
     .suffix = ОППГ, Заполненный
 ent-RMCArmorPMCRiot = доспех для разгона беспорядков UA-M1
 ent-RMCArmorPMCRiotSynth = синтетический доспех UA-M1S
-    .suffix = { ent-RMCArmorPMCRiot.suffix }
 ent-RMCArmorCBRN = доспех РХБЗ M3-M
 ent-RMCArmorCBRNAdvanced = модернизированный доспех РХБЗ M3-M

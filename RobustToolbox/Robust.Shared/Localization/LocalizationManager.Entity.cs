@@ -96,7 +96,12 @@ namespace Robust.Shared.Localization
                             && !bundle.TryGetMessage(locId, "desc", null, out var err1, out desc))
                         {
                             desc = null;
-                            allErrors.AddRange(err1);
+                            // У многих сущностей в ru-RU нет .desc: описание тогда берётся из прототипа, это не ошибка
+                            foreach (var e in err1)
+                            {
+                                if (!e.ToString().StartsWith("No value"))
+                                    allErrors.Add(e);
+                            }
                         }
 
                         if (suffix == null

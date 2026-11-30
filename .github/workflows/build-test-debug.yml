@@ -8,47 +8,74 @@ on:
     types: [ opened, reopened, synchronize, ready_for_review ]
     branches: [ master, staging, stable, main, spacefront-split ]
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  build:
+  content-tests:
+    name: Content Tests
     if: github.actor != 'RounyBot' && github.event.pull_request.draft == false
-    strategy:
-      fail-fast: true
-      matrix:
-        os: [ubuntu-latest]
-
-    runs-on: ${{ matrix.os }}
-
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-    - name: Checkout Master
-      uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+      - name: Setup .NET Core
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 9.0.x
+      - name: Install dependencies
+        run: dotnet restore Content.Tests/Content.Tests.csproj
+      - name: Build XAML injectors
+        run: dotnet build RobustToolbox/Robust.Client.Injectors/Robust.Client.Injectors.csproj --configuration Debug /m
+      - name: Build
+        run: dotnet build Content.Tests/Content.Tests.csproj --configuration DebugOpt --no-restore /m
+      - name: Run Content.Tests
+        run: dotnet test --no-build --configuration DebugOpt Content.Tests/Content.Tests.csproj -- NUnit.ConsoleOut=0
 
+  integration-tests:
+    name: "Integration Tests (shard ${{ matrix.shard }})"
+    if: github.actor != 'RounyBot' && github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [ 0, 1, 2, 3 ]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Setup .NET Core
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 9.0.x
+      - name: Install dependencies
+        run: dotnet restore Content.IntegrationTests/Content.IntegrationTests.csproj
+      - name: Build XAML injectors
+        run: dotnet build RobustToolbox/Robust.Client.Injectors/Robust.Client.Injectors.csproj --configuration Debug /m
+      - name: Build
+        run: dotnet build Content.IntegrationTests/Content.IntegrationTests.csproj --configuration DebugOpt --no-restore /m
+      - name: Run Content.IntegrationTests
+        env:
+          DOTNET_gcServer: 1
+        run: |
+          FILTER="$(python3 Tools/ci/shard_tests.py ${{ matrix.shard }} 4)"
+          dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj \
+            --filter "$FILTER" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
 
-
-
-    - name: Setup .NET Core
-      uses: actions/setup-dotnet@v5
-      with:
-        dotnet-version: 9.0.x
-
-    - name: Install dependencies
-      run: dotnet restore
-
-    - name: Build Project
-      run: dotnet build --configuration DebugOpt --no-restore /m
-
-    - name: Run Content.Tests
-      run: dotnet test --no-build --configuration DebugOpt Content.Tests/Content.Tests.csproj -- NUnit.ConsoleOut=0
-
-    - name: Run Content.IntegrationTests
-      shell: pwsh
-      run: |
-        $env:DOTNET_gcServer=1
-        dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
   ci-success:
     name: Build & Test Debug
     needs:
-      - build
+      - content-tests
+      - integration-tests
+    if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: CI succeeded
-        run: exit 0
+      - name: Check results
+        env:
+          CONTENT_TESTS: ${{ needs.content-tests.result }}
+          INTEGRATION_TESTS: ${{ needs.integration-tests.result }}
+        run: |
+          echo "content-tests=$CONTENT_TESTS integration-tests=$INTEGRATION_TESTS"
+          if [[ "$CONTENT_TESTS" != "success" && "$CONTENT_TESTS" != "skipped" ]] || [[ "$INTEGRATION_TESTS" != "success" && "$INTEGRATION_TESTS" != "skipped" ]]; then
+            exit 1
+          fi

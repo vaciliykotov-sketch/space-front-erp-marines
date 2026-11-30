@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMMilitaryPolice
-  name: "отдел-CMВоеннаяПолиция"
+  name: "cm-department-military-police"
   description: cm-department-MilitaryPolice-description
   color: "#DE3A3A"
   roles:

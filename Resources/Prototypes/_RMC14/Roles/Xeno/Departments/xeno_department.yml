@@ -2,7 +2,7 @@
   parent: CMDepartmentBase
   id: CMXeno
   hidden: true
-  name: "отдел-CMКсено"
+  name: "cm-department-xeno"
   description: cm-department-Xeno-description
   color: "#8b36a6"
   weight: 100

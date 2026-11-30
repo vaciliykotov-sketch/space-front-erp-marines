@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMMedbay
-  name: "отдел-CMМедбей"
+  name: "cm-department-medical"
   description: cm-department-Medical-description
   color: "#008160"
   roles:

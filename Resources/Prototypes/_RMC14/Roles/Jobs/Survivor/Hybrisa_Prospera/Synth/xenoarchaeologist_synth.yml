@@ -35,7 +35,6 @@
 
 - type: entity
   id: RMCSurvivorPresetHybrisaSynthXenoarch
-  setPreference: false
   name: "пресет синтета-выжившего ксеноархеолога Хибриса"
   categories: [ HideSpawnMenu ]
   components:

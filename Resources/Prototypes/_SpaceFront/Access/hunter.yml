@@ -1,0 +1,8 @@
+- type: accessLevel
+  id: STAccessHunterSecure
+
+- type: accessLevel
+  id: STAccessHunterElder
+
+- type: accessLevel
+  id: STAccessHunterAncient

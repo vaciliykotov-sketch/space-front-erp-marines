@@ -43,6 +43,9 @@ public sealed class SpawnerSystem : EntitySystem
         if (!_random.Prob(component.Chance))
             return;
 
+        if (component.Prototypes.Count == 0)
+            return;
+
         var number = _random.Next(component.MinimumEntitiesSpawned, component.MaximumEntitiesSpawned);
         var coordinates = Transform(uid).Coordinates;
 

@@ -44,7 +44,6 @@
 - type: entity
   parent: RMCSurvivorPresetSecurity
   id: RMCSurvivorPresetHybrisaCorporateSecurity
-  setPreference: false
   name: "пресет колониста корпоративной охраны Hybrisa"
   categories: [ HideSpawnMenu ]
   components:

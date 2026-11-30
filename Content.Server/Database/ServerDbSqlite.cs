@@ -49,6 +49,9 @@ namespace Content.Server.Database
 
             if (synchronous)
             {
+                // Stories-start: колонка voice уже есть на живых серверах
+                SqliteVoiceBaseline.Apply(prefsCtx);
+                // Stories-end
                 prefsCtx.Database.Migrate();
                 _dbReadyTask = Task.CompletedTask;
                 prefsCtx.Dispose();
@@ -57,6 +60,9 @@ namespace Content.Server.Database
             {
                 _dbReadyTask = Task.Run(() =>
                 {
+                    // Stories-start: колонка voice уже есть на живых серверах
+                    SqliteVoiceBaseline.Apply(prefsCtx);
+                    // Stories-end
                     prefsCtx.Database.Migrate();
                     prefsCtx.Dispose();
                 });

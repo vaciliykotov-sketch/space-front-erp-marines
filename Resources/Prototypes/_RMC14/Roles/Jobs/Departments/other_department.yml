@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMOther
-  name: "отдел-CMПрочее"
+  name: "cm-department-other"
   description: cm-department-Other-description
   color: "#595959"
   roles:

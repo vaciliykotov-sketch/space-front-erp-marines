@@ -4,7 +4,6 @@ ent-IntercomConstructed = { ent-BaseIntercom }
     .suffix = Пустой, Панель открыта
 ent-Intercom = { ent-IntercomConstructed }
 ent-BaseIntercomSecure = { ent-Intercom }
-    .suffix = { ent-Intercom.suffix }
 ent-IntercomCommon = { ent-Intercom }
     .suffix = Общий
 ent-IntercomCommand = { ent-BaseIntercomSecure }

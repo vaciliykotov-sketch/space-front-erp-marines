@@ -33,6 +33,7 @@
 ## Spam letters
 
 delivery-spam-1 =   Робаст Тулбокс — Специальное предложение!
+    .desc =         An advertisement for robust toolboxes.
     .content =      { "[color=blue][head=1]" }
                     ░░▄▀░░
                     ░▄█▄▄▀ [head=3]РОБАСТ — ТУЛБОКСЫ И ИНСТРУМЕНТЫ[/head]
@@ -51,6 +52,7 @@ delivery-spam-1 =   Робаст Тулбокс — Специальное пр�
                     -НЕВАЖНО, ЕСЛИ ОРГАН НЕ ВАШ! НАМ НАСРАТЬ!
 
 delivery-spam-2 =   Причины выбрать Nanotrasen!
+    .desc =         An advertisement for Nanotrasen.
     .content =      { -delivery-header-nanotrasen }
 
                     { "[head=2]ТОП ТРИ ПРИЧИНЫ НЕКОМПЕТЕНТНОСТИ СИНДИКАТА[/head]" }
@@ -65,6 +67,7 @@ delivery-spam-2 =   Причины выбрать Nanotrasen!
                     ИХ ЛОГОТИП УЖАСЕН! ОНИ ДУМАЮТ, ЧТО ТИПО КРУТЫЕ СО СВОИМ ЛОГОТИПОМ! ОО, ВЗГЛЯНИТЕ НА НАС, МЫ ТАКИЕ КРУТЫЕ! ААА, ЗМЕЯ, КОТОРАЯ ТИПО КАК S! КАК КРЕАТИВНО! МОЙ ТРЁХЛЕТНИЙ СЫН И ТО БЫ СМОГ НАРИСОВАТЬ ЛОГОТИП ПОЛУЧШЕ!
 
 delivery-spam-3 =   Причины выбрать Синдикат!
+    .desc =         An advertisement for The Syndicate.
     .content =      { -delivery-header-syndicate }
 
                     { "[head=2]ТОП ТРИ ПРИЧИНЫ НЕКОМПЕТЕНТНОСТИ НАНОТРЕЙЗЕН[/head]" }
@@ -79,6 +82,7 @@ delivery-spam-3 =   Причины выбрать Синдикат!
                     ИХ МЕТОДЫ УБИЙСТВА ЛИШЕНЫ ВООБРАЖЕНИЯ! ПРОСТО РАССТРЕЛЫ! НЕ ВЫБРАСЫВАНИЕ ЛЮДЕЙ В КОСМОС, НЕ СКАРМЛИВАНИЕ ЛЮДЕЙ ПЕРЕРАБОТЧИКАМ МУСОРА С ВЫКЛЮЧЕНЫМ РЕЖИМОМ БЕЗОПАСНОСТИ, НЕ ПОДКИДЫВАНИЕ БОМБ В КАРМАНЫ! СКУКОТИЩА!
 
 delivery-spam-4 =   Устали от взрывов научного отдела?
+    .desc =         Follow these simple steps to ensure it never happens again!
     .content =      { "[head=3]Учёные будет ОБОЖАТЬ вас за это!!!" }
 
                     { "[bold]ВЫ[/bold] устали от научного отдела вашей станции, который только взрывается и не занимается [bold]РЕАЛЬНОЙ[/bold] наукой??" }
@@ -96,6 +100,7 @@ delivery-spam-4 =   Устали от взрывов научного отдел
                     { "[color=lightgray]Примечание: Клан Паука не несёт ответственности за любое наказание, наложенное вашим начальством.[/color]" }
 
 delivery-spam-5 =   БЕСССПЛАТНЫЙ ПОЛНЫЙ ДОСТУП!!
+    .desc =         Did you ever want free all access?!
     .content =      { "[head=3]Вы когда-нибудь мечтали о [italic][color=green]Бесссплатном [bold]Полном доссступе!?!?[/bold][/color][/italic][/head]" }
                     { "[head=2]ТЕПЕРЬ ВЫ МОЖЕТЕ ЕГО ПОЛУЩЩИТЬ!![/head]!" }
 
@@ -111,6 +116,7 @@ delivery-spam-5 =   БЕСССПЛАТНЫЙ ПОЛНЫЙ ДОСТУП!!
                     { "[/color]" }
 
 delivery-spam-6 =   УВЕДОМЛЕНИЕ ОТ НАНАТРАЗЕН!!
+    .desc =         An official notice from the CEO of Nanotrasn?!
     .content =      { "[color=red] ОФИЦИАЛНОЕ СООБЩЕНИЕ ГЛАВЫ [color=blue]НАНАТРАЗЕН[/color][/color]" }
 
                     Уважаемый сэр или мадам или другой незначимый персонал станци
@@ -122,6 +128,7 @@ delivery-spam-6 =   УВЕДОМЛЕНИЕ ОТ НАНАТРАЗЕН!!
                     { "[head=2][color=red]ИГНОРИРОВАНИЕ ЭТОГО ПРИКАЗА ГРОЗИТ ВАМ КАРОЙ ОТ [color=green]ЦЕНТКО[/color]!!!!![/head][/color]" }
 
 delivery-spam-7 =   Отправьте подкрепление!
+    .desc =         An official notice from... an alternate timeline?
     .content =      { -delivery-header-nanotrasen-alternate-timeline }
 
                     { "[head=2]Это официальное уведомление [color=red]Начальника Службы Безопасности[/color] Космической станции 15 Nanotrasen.[/head]" }
@@ -135,6 +142,7 @@ delivery-spam-7 =   Отправьте подкрепление!
                     Слава Nanotrasen.
 
 delivery-spam-8 =   Дети Нар'Си
+    .desc =         A local cult is looking for recruits.
     .content =      { "[color=#134975][head=2]Дети Нар'Си[/head][/color]" }
                                                     Начало Новой Эры
                     { "[bold]══──══──══──══──══──══──══──══──══──══──══[/bold]" }
@@ -153,6 +161,7 @@ delivery-spam-8 =   Дети Нар'Си
                     Вам остаётся лишь произнести [color=#FF0000][italic]"Sas'so c'arta forbici!"[/italic][/color]
 
 delivery-spam-9 =   Хочешь сразиться?!
+    .desc =         Advertisement for a local fighting club.
     .content =      { "[color=#aaaaaa]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]" }
                                                 { "[bold][head=1]КЛЕТКА ЯРОСТИ[/head][/bold]" }
                     { "[color=#aaaaaa]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]" }
@@ -173,6 +182,7 @@ delivery-spam-9 =   Хочешь сразиться?!
                     Никакого оружия, никакой брони — только чистая незамутнённая [bold]ДРАКА[/bold]. Не будь [bold]СЛАБАКОМ[/bold]. Завоюйте славу самого робастного бойца своей станции в [color=#FF0000][bold]КЛЕТКЕ ЯРОСТИ[/bold][/color] уже сегодня!
 
 delivery-spam-10 =  НЕ ОТКРЫВАЙ ЭТО ПИСЬМО
+    .desc =         You have been cursed!
     .content =      { "[color=#FF0000][bold][head=2]ОСТАНОВИСЬ[/head][/bold][/color]" }
 
                     Елси ти читаешь этот текст то...[color=#FF0000][head=3]ТЫ УЖЕ ПРОКЛАТ!!![/head][/color]
@@ -213,6 +223,7 @@ delivery-spam-10 =  НЕ ОТКРЫВАЙ ЭТО ПИСЬМО
                     ░░░░░░░░░░░░░░░░░░░░[color=#6EC543]████[/color]░░░░░░░░░░
 
 delivery-spam-11 =  Помоги маме и папе!
+    .desc =         Parents in need of financial support.
     .content =      { "[bold]Привет Малыш,[/bold]" }
 
                     Это пишут твои родители: нам срочно нужны деньги! Правителство проверили наши налоги и теперь у нас долг в 100,000 кредитов! Просим помочь нам! Они принимают только подарочные карты, поэтому тебе нужно отправить нам 100 карт Биса по 1000 кредитов.
@@ -229,6 +240,7 @@ delivery-spam-11 =  Помоги маме и папе!
                     { "[italic]твои родители[/italics]" }
 
 delivery-spam-12 =  Присоединяйтесь к нам на первом рейсе!
+    .desc =         Advertisement for a relaxing voyage.
     .content =      { "[head=2]Присоединяйтесь к нам на первом рейсе...[/head]" }
 
                         ░█▄▀░█▄▀░░░█▀▄░█▀▀░▄▀▄░█▀█░█▄▀░█▀▀░█▀█░█▀▄

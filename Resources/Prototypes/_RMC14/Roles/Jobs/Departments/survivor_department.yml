@@ -2,7 +2,7 @@
   parent: CMDepartmentBase
   id: CMSurvivor
   hidden: true
-  name: "отдел-CMВыживший"
+  name: "cm-department-survivor"
   description: cm-department-Survivor-description
   color: "#C38312"
   roles:

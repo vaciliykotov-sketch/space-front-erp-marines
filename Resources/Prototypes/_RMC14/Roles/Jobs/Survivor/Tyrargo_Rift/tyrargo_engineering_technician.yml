@@ -58,7 +58,6 @@
 - type: entity
   parent: RMCSurvivorPresetTyrargoSurvivorNoPistol
   id: RMCSurvivorPresetTyrargoCET
-  setPreference: false
   name: "пресет выжившего техника боевой инженерии морпеха Тирарго"
   categories: [ HideSpawnMenu ]
   components:

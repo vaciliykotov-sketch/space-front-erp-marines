@@ -1,1 +1,13 @@
-# SquadWar: ванильные крафты вырезаны.
+﻿- type: constructionGraph
+  id: Artifact
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: done
+      steps:
+      - material: ArtifactFragment
+        amount: 4
+        doAfter: 5
+  - node: done
+    entity: ComplexXenoArtifactItem

@@ -57,7 +57,6 @@
 - type: entity
   parent: RMCSurvivorPresetTyrargoSurvivorNoPrimary
   id: RMCSurvivorPresetTyrargoMarksman
-  setPreference: false
   name: "предустановка выжившего морпеха-снайпера Тирарго"
   categories: [ HideSpawnMenu ]
   components:

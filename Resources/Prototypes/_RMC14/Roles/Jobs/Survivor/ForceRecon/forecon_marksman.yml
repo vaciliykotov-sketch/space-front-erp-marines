@@ -52,7 +52,6 @@
 - type: entity
   parent: RMCSurvivorPresetForecon
   id: RMCSurvivorPresetForeconMarksman
-  setPreference: false
   name: "предустановка выжившего марксмана передового отряда"
   categories: [ HideSpawnMenu ]
   components:

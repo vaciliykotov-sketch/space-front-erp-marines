@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMRequisitions
-  name: "отдел-CMСнабжение"
+  name: "cm-department-requisitions"
   description: cm-department-Requisitions-description
   color: "#5F4519"
   roles:

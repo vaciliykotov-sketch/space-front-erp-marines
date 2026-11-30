@@ -31,7 +31,6 @@
 
 - type: entity
   id: RMCSurvivorPresetSPPCrashlandWeaponOnly
-  setPreference: false
   name: spp пресет выжившего после крушения только оружие
   categories: [ HideSpawnMenu ]
   components:

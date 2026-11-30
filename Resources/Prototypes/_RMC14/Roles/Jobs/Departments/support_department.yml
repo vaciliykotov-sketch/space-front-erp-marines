@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMAuxiliarySupport
-  name: "отдел-CMВспомогательнаяПоддержка"
+  name: "cm-department-auxiliary-support"
   description: cm-department-AuxiliarySupport-description
   color: "#C38312"
   roles:

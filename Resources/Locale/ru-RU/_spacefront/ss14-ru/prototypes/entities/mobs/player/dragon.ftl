@@ -1,6 +1,5 @@
 ent-BaseMobDragon = дракон из космоса
 ent-MobDragon = { ent-BaseMobDragon }
-    .suffix = { ent-BaseMobDragon.suffix }
 ent-DragonsBreathGun = лёгкое дракона
 ent-MobDragonDungeon = { ent-BaseMobDragon }
     .suffix = Подземелье

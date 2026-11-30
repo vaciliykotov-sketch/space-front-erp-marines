@@ -22,7 +22,6 @@
 - type: entity
   parent: [RMCSurvivorPresetCivilianRareItem, RMCSurvivorPresetCivilian]
   id: RMCSurvivorPresetCivilianUnique
-  setPreference: false
   name: "уникальная предустановка гражданского колониста"
   categories: [ HideSpawnMenu ]
   components:
@@ -83,7 +82,6 @@
 - type: randomHumanoidSettings
   parent: RMCSettingsGhostRole
   id: RMCSurvivorCivilianUnique
-  setPreference: false
   components:
   - type: RMCJobSpawner
     job: RMCSurvivorCivilianUnique

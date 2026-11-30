@@ -62,7 +62,6 @@
 - type: entity
   parent: RMCSurvivorPresetForecon
   id: RMCSurvivorPresetForeconSquadLead
-  setPreference: false
   name: "предустановка выжившего лидера отряда передового отряда"
   categories: [ HideSpawnMenu ]
   components:

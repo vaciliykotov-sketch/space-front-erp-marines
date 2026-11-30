@@ -63,7 +63,6 @@
 - type: randomHumanoidSettings
   parent: RMCSettingsGhostRole
   id: RMCSurvivorFlightOperator
-  setPreference: false
   components:
   - type: RMCJobSpawner
     job: CMSurvivorFlightOperator

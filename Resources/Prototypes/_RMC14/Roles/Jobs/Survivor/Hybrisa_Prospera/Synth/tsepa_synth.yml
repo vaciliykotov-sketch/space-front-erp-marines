@@ -44,7 +44,6 @@
 
 - type: entity
   id: RMCSurvivorPresetHybrisaSynthTSEPA
-  setPreference: false
   name: "пресет синтета-выжившего колониста TSEPA Хибриса"
   categories: [ HideSpawnMenu ]
   components:

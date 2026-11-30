@@ -62,7 +62,6 @@
 - type: entity
   parent: RMCSurvivorPresetCorporate
   id: RMCSurvivorPresetHybrisaCorporateLiaison
-  setPreference: false
   name: "пресет корпоративного представителя Hybrisa"
   categories: [ HideSpawnMenu ]
   components:

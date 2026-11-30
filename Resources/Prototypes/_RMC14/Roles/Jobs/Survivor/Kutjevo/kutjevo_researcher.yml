@@ -36,6 +36,5 @@
 - type: entity
   parent: RMCSurvivorPresetScientist
   id: RMCSurvivorPresetKutjevoResearcher
-  setPreference: false
   name: 预设 колониста-исследователя Кутьево # TODO RMC14 random research notes
   categories: [ HideSpawnMenu ]

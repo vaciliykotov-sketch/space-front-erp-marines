@@ -1,7 +1,7 @@
 - type: department
   parent: CMDepartmentBase
   id: CMCommand
-  name: "отдел-CMКомандование"
+  name: "cm-department-command"
   description: cm-department-Command-description
   color: "#334E6D"
   roles:

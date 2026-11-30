@@ -60,7 +60,6 @@
 - type: entity
   parent: RMCSurvivorPresetForeconNoPistol
   id: RMCSurvivorPresetForeconSupportTech
-  setPreference: false
   name: "предустановка выжившего техника поддержки передового отряда"
   categories: [ HideSpawnMenu ]
   components:

@@ -1,4 +1,5 @@
 #nullable enable
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -42,12 +43,17 @@ public static partial class PoolManager
 
     private static HashSet<Assembly> _contentAssemblies = default!;
 
+    // Для диагностики в CI: уровень из CONTENT_TEST_FAILURE_LEVEL (например Fatal) не обрывает тесты на первой ошибке контента
+    private static LogLevel? FailureLevelOverride =>
+        Enum.TryParse<LogLevel>(Environment.GetEnvironmentVariable("CONTENT_TEST_FAILURE_LEVEL"), true, out var level) ? level : null;
+
     public static async Task<(RobustIntegrationTest.ServerIntegrationInstance, PoolTestLogHandler)> GenerateServer(
         PoolSettings poolSettings,
         TextWriter testOut)
     {
         var options = new RobustIntegrationTest.ServerIntegrationOptions
         {
+            FailureLogLevel = FailureLevelOverride ?? RTCVars.FailureLogLevel.DefaultValue,
             ContentStart = true,
             Options = new ServerOptions()
             {
@@ -129,7 +135,7 @@ public static partial class PoolManager
     {
         var options = new RobustIntegrationTest.ClientIntegrationOptions
         {
-            FailureLogLevel = LogLevel.Warning,
+            FailureLogLevel = FailureLevelOverride ?? LogLevel.Warning,
             ContentStart = true,
             ContentAssemblies = new[]
             {

@@ -7,7 +7,6 @@
   - type: Item
     size: Small
   - type: Handcuff
-    cuffedRSI: _Wega/Clothing/OuterClothing/Misc/shibari_white.rsi
     breakoutTime: 20
     cuffTime: 15
     uncuffTime: 5
@@ -22,10 +21,6 @@
       path: /Audio/Items/Handcuffs/rope_breakout.ogg
     startBreakoutSound:
       path: /Audio/Items/Handcuffs/rope_takeoff.ogg
-  - type: Sprite
-    sprite: _Wega/Clothing/OuterClothing/Misc/shibari_white.rsi
-    state: handcuff
-    scale: 0.7,0.7
   - type: Contraband
     severity: Minor
 
@@ -33,10 +28,3 @@
   parent: ClothingOuterShibariWhite
   id: ClothingOuterShibariRed
   name: red shibari
-  components:
-  - type: Handcuff
-    cuffedRSI: _Wega/Clothing/OuterClothing/Misc/shibari_red.rsi
-  - type: Sprite
-    sprite: _Wega/Clothing/OuterClothing/Misc/shibari_red.rsi
-    state: handcuff
-    scale: 0.7,0.7

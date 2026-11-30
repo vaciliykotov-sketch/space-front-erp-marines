@@ -59,7 +59,6 @@
 
 - type: entity
   id: RMCSurvivorPresetGoonTrijent
-  setPreference: false
   name: "пресет головореза выжившего на Трайенте"
   categories: [ HideSpawnMenu ]
   components:
