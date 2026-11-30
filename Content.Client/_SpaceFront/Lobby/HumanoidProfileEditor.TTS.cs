@@ -3,7 +3,6 @@ using Content.Shared._SpaceFront.CCCVars;
 using Robust.Client.UserInterface;
 
 namespace Content.Client.Lobby.UI;
-namespace Content.Client.Lobby.UI;
 
 public sealed partial class HumanoidProfileEditor
 {

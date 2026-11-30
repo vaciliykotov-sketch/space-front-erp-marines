@@ -1,0 +1,19 @@
+name: No submodule update checker
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'RobustToolbox'
+  push:
+    branches: [main]
+    paths:
+      - 'RobustToolbox'
+
+jobs:
+  this_aint_right:
+    name: RobustToolbox modification in main found
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail
+        run: exit 1
