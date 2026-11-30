@@ -14,4 +14,4 @@ jobs:
     - name: Disable path quoting
       run: git config core.quotepath false
     - name: Check for CRLF
-      run: Tools/check_crlf.py
+      run: python3 Tools/check_crlf.py
