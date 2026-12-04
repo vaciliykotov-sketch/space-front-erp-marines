@@ -1,0 +1,20 @@
+name: No submodule update checker
+
+on:
+  pull_request:
+    branches: [ samosbor ]
+    paths:
+      - 'RobustToolbox'
+  push:
+    branches: [ samosbor ]
+    paths:
+      - 'RobustToolbox'
+  workflow_dispatch:
+
+jobs:
+  this_aint_right:
+    name: RobustToolbox modification in samosbor found
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail
+        run: exit 1

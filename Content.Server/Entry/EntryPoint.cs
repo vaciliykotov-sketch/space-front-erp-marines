@@ -78,6 +78,7 @@ namespace Content.Server.Entry
         [Dependency] private ServerInfoManager _serverInfo = default!;
         [Dependency] private ServerUpdateManager _updateManager = default!;
         [Dependency] private ServerFeedbackManager _feedbackManager = null!;
+        [Dependency] private TTSManager _ttsManager = default!; // Samosbor-edit
 
         public override void PreInit()
         {
@@ -135,7 +136,7 @@ namespace Content.Server.Entry
             _job.Initialize();
             _rateLimit.Initialize();
             // Samosbor-start
-            IoCManager.Resolve<TTSManager>().Initialize();
+            _ttsManager.Initialize();
             // Samosbor-end
         }
 

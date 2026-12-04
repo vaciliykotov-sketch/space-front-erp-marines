@@ -948,7 +948,7 @@ namespace Content.Shared.Preferences
             hashCode.Add(Age);
             hashCode.Add((int)Sex);
             hashCode.Add(Voice);
-            hashCode.Add(TTSVoice); // Samosbor-edit
+            hashCode.Add(TTSVoice); // sam-edit
             hashCode.Add((int)Gender);
             hashCode.Add(Appearance);
             hashCode.Add((int)SpawnPriority);

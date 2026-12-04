@@ -84,6 +84,6 @@ internal static class ServerContentIoC
         deps.Register<ServerFeedbackManager>();
         deps.Register<ISharedFeedbackManager, ServerFeedbackManager>();
         deps.Register<WhitelistManager>();
-        IoCManager.Register<TTSManager>(); // Samosbor-edit
+        deps.Register<TTSManager>(); // Samosbor-edit
     }
 }
